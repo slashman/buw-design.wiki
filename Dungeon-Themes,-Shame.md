@@ -1,0 +1,9 @@
+## Lore
+Reaching the entrance to the dungeon Shame will test thy navigator's skills to their limits, for 'tis to be found at the headwaters of the Lost River, far to the northwest of Britannia. Great wealth is to be had by those who can penetrate to the 6th Level of this sinkhole of doom, but there dwell creatures therein that 'tis best not to speak of in public meeting places, for the very mention of these beings is likely to cause a panic amongst the general populace. The seeker need only attain the 2nd Level to encounter the altar containing the purple stone, but the Altar Rooms of Truth and Courage summon the bravest to the lowermost depths.
+- from The Way of the Avatar (Ultima IV)
+
+Some say the Mine known as Shame was closed because of the Lost River's frequent flooding of its upper levels, but others spin fanciful stories about strange, tiny elf-like beings in green suits who would scurry up from the depths and pilfer the miners' supplies, leaving them to starve to death. Whatever their reasons, Britannian miners long ago abandoned Shame to the creatures of the night.
+- from Paths of Destiny (Ultima V)
+
+Now this is my kind of dungeon. Not that I'm normally interested in going into dungeons at all, but this was different. Sionnach convinced me to go down there looking for gold with him, and I have to admit, he was right. There were nuggets of it just lying around on the ground all over, and more to be found with a shovel or pick. True, there were bats and rats and a few alligators down there, but we didn't have too much trouble. And we both had swamp boots for wading through the muddy parts. It was a most profitable excursion, and I had quite a nice visit with Terri at the mint in Britain afterwards.
+- from The Book of Prophecy (Ultima VI)
