@@ -1,3 +1,4 @@
+![](http://wiki.ultimacodex.com/images/d/d0/Lccovet.gif)
 Covetous is a monument to the perils of Selfishness, being the antidungeon of Sacrifice. As such, it's a ruined, once beautiful crypt, that was eventually overrun by monster from the depths.
 
 Thematically, there's room to explore with the Ancient Rulers of Minoc, of which not much is said on the Ultima canon. We can also link them with the Mines of Morinia from Ultima 3.
