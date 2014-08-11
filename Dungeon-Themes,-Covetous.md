@@ -1,14 +1,14 @@
 ![](http://wiki.ultimacodex.com/images/d/d0/Lccovet.gif)
+
 Covetous is a monument to the perils of Selfishness, being the antidungeon of Sacrifice. As such, it's a ruined, once beautiful crypt, that was eventually overrun by monster from the depths.
 
 Thematically, there's room to explore with the Ancient Rulers of Minoc, of which not much is said on the Ultima canon. We can also link them with the Mines of Morinia from Ultima 3.
 
-## Design notes
-* Type: Crypt for the old rulers of Minoc (Mixed with caverns)
-* Enemies: Orcs, Trolls, Wizards, Abominations
-* Items: Orange Stone, Taper of Sacrifice 
+* **Type:** Crypt for the old rulers of Minoc (Mixed with caverns)
+* **Enemies**: Orcs, Trolls, Wizards, Abominations
+* **Items**: Orange Stone, Taper of Sacrifice 
 
-Notes:
+## General Notes
 * Entrance is hewn out in a cliff
 * 5th level has a vault of gold (The crypt treasure)
 * Labyrinthine tunnels and caves
@@ -25,6 +25,39 @@ Notes:
 * Level 6 - Tombs of the great kings of Minoc, lots of lore and deadly traps, should find a way to open the main tomb and fetch an awesome artifact (Taper of Sacrifice)
 * Level 7 - Stone is here, but requires a trip to Level 8 to go back. This is mostly dark caverns but also contains three magical orbs in hard to get locations.
 * Level 8 - Dangerous caverns with lots of abominations and the boss (Infernal Troll), stairway back to Level 7 to the stone chamber. Doors to the Altar Rooms of Love and Courage
+
+## Tiles
+### Ground
+* Cave 1
+* Cave 2
+* Dark Cave 1
+* Dark Cave 2
+* Crypt Floor (Ruined)
+* Crypt Floor
+* Tomb Floor
+
+### Walls
+* Cave
+* Dark Cave
+* Crypt
+* Tomb
+
+### Ceilings
+* Cave
+* Dark Cave
+* Crypt
+* Darkness
+* Tomb
+
+## Monsters
+* Level 1 - Rat, Bat
+* Level 2 - Orc, Rat, Goblin
+* Level 3 - Skeleton, Goblin, Troll
+* Level 4 - Wizard, Orc, Rat, Goblin
+* Level 5 - Goblin, Skeleton, Ghost
+* Level 6 - Necromancer, Skeleton
+* Level 7 - Gazer, Necromancer, Headless
+* Level 8 - Headless, Phantom Warrior, Ettin
 
 ## Lore
 
