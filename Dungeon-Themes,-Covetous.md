@@ -1,9 +1,9 @@
 Covetous is a monument to the perils of Selfishness, being the antidungeon of Sacrifice. As such, it's a ruined, once beautiful crypt, that was eventually overrun by monster from the depths. 
 
 ## Design notes
-Type: Crypt for the old rulers of Minoc (Mixed with caverns)
-Enemies: Orcs, Trolls, Wizards, Abominations
-Items: Orange Stone (Level 7)
+* Type: Crypt for the old rulers of Minoc (Mixed with caverns)
+* Enemies: Orcs, Trolls, Wizards, Abominations
+* Items: Orange Stone (Level 7)
 
 Notes:
 * Entrance is hewn out in a cliff
