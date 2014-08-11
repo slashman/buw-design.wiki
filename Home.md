@@ -1,3 +1,3 @@
 Welcome to the buw-design wiki!
 
-[Level Design](LDGeneralParameters)
+[Level Design](Level Design)
