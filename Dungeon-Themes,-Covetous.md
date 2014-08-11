@@ -15,14 +15,14 @@ Notes:
 * Populated by a sect of wizards experimenting with monsters
 
 ## Proposed Layout
-Level 1 - Twisty cave-in leading to the crypt entrance. Need to find the Crypt Key to enter
-Level 2 - Crypt entrance
-Level 3 - Crypt, some not too nasty traps. Orb of Strength
-Level 4 - Wizards lair, cages with monsters and humans. A random event triggers opening the caves and letting all monsters loose.
-Level 5 - Treasure of Minoc. A large treasure that should require solving a puzzle to get to it.
-Level 6 - Tombs of the great kings of Minoc, lots of lore and deadly traps
-Level 7 - Stone is here, but requires a trip to Level 8 to go back. This is mostly dark caverns but also contains three magical orbs in hard to get locations.
-Level 8 - Dangerous caverns with lots of abominations and the boss (Zorn Gazer), stairway back to Level 7 to the stone chamber. Doors to the Altar Rooms of Love and Courage (Unopenable)
+* Level 1 - Twisty cave-in leading to the crypt entrance. Need to find the Crypt Key to enter
+* Level 2 - Crypt entrance
+* Level 3 - Crypt, some not too nasty traps. Orb of Strength
+* Level 4 - Wizards lair, cages with monsters and humans. A random event triggers opening the caves and letting all monsters loose.
+* Level 5 - Treasure of Minoc. A large treasure that should require solving a puzzle to get to it.
+* Level 6 - Tombs of the great kings of Minoc, lots of lore and deadly traps
+* Level 7 - Stone is here, but requires a trip to Level 8 to go back. This is mostly dark caverns but also contains three magical orbs in hard to get locations.
+* Level 8 - Dangerous caverns with lots of abominations and the boss (Zorn Gazer), stairway back to Level 7 to the stone chamber. Doors to the Altar Rooms of Love and Courage (Unopenable)
 
 ## Lore
 
