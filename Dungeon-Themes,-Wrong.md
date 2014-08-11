@@ -1,0 +1,6 @@
+## Lore
+The dungeon of Wrong can be found on the northwestern shore of Lost Hope Bay, far to the north of the castle of our liege lord. While this dungeon may seem mild to the casual observer, 'tis in truth a veritable quagmire of vile and treacherous traps. Use extreme caution on the 5th Level, and beware of the one-way secret doors and the force fields that lie beyond them of the 6th Level. The green stone can be found on the altar of the 8th Level, and thou may also find the Altar Rooms of Love and Truth in these depths.
+- from The Way of the Avatar (Ultima IV)
+
+Once the most feared of prisons, the dungeon Wrong is an underground fortress whose cells are haunted by unliving remnants of those who died there. Orcs now cache their victims' treasures in the same chambers where soldiers of ancient kings stood watch over the torture of prisoners, and underground rivers turn the prisoner's oubliettes into breeding grounds for things better left unnamed. In the very heart of northern Britannia is the entrance to this place of hate and ruin.
+- from Paths of Destiny (Ultima V)
