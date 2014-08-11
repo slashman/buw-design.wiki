@@ -1,28 +1,29 @@
-Covetous is a monument to the perils of Selfishness, being the antidungeon of Sacrifice. As such, it's a ruined, once beautiful crypt, that was eventually overrun by monster from the depths. 
+Covetous is a monument to the perils of Selfishness, being the antidungeon of Sacrifice. As such, it's a ruined, once beautiful crypt, that was eventually overrun by monster from the depths.
+
+Thematically, there's room to explore with the Ancient Rulers of Minoc, of which not much is said on the Ultima canon. We can also link them with the Mines of Morinia from Ultima 3.
 
 ## Design notes
 * Type: Crypt for the old rulers of Minoc (Mixed with caverns)
 * Enemies: Orcs, Trolls, Wizards, Abominations
-* Items: Orange Stone (Level 7)
+* Items: Orange Stone, Taper of Sacrifice 
 
 Notes:
 * Entrance is hewn out in a cliff
 * 5th level has a vault of gold (The crypt treasure)
 * Labyrinthine tunnels and caves
 * Deepest levels are caverns
-* Check out references for Minoc on Sorsaria for Lore
 * Caged monsters and humans in some levels
 * Populated by a sect of wizards experimenting with monsters
 
 ## Proposed Layout
-* Level 1 - Twisty cave-in leading to the crypt entrance. Need to find the Crypt Key to enter (Must find it over the corpse of a slave worker). Flavour the cave with rats and bats.
+* Level 1 - Twisty cave-in leading to the crypt entrance. Need to find the Crypt Key to enter (Must find it over the corpse of a slave worker). Flavour the cave with rats and bats. Cave should have deadends.
 * Level 2 - Crypt entrance, secret rooms with minor treasure, minor traps, should solve a puzzle to enter the crypt. Some orcs (not many)
 * Level 3 - Crypt, some not too nasty traps. Orb of Strength as level prize requiring beating a Troll.
 * Level 4 - Wizards lair, cages with monsters and humans. A random event triggers opening the cages and letting all monsters loose (end of level event).
 * Level 5 - Treasure of Minoc. A large treasure that should require solving a puzzle to get to it and pass thru. Secret rooms with moar treasure.
 * Level 6 - Tombs of the great kings of Minoc, lots of lore and deadly traps, should find a way to open the main tomb and fetch an awesome artifact (Taper of Sacrifice)
 * Level 7 - Stone is here, but requires a trip to Level 8 to go back. This is mostly dark caverns but also contains three magical orbs in hard to get locations.
-* Level 8 - Dangerous caverns with lots of abominations and the boss (Infernal Troll), stairway back to Level 7 to the stone chamber. Doors to the Altar Rooms of Love and Courage (Unopenable)
+* Level 8 - Dangerous caverns with lots of abominations and the boss (Infernal Troll), stairway back to Level 7 to the stone chamber. Doors to the Altar Rooms of Love and Courage
 
 ## Lore
 
