@@ -12,6 +12,6 @@ Effectiveness of the attack depends on the type of the weapon being used, as wel
 Additionally there are ranged weapons which can do any of the three different kinds of damage:
 * Bows do thrusting damage
 * Stones do bashing damage
-* Shurikens do slashing damage
+* Magic Axes do slashing damage
 
 Ranged weapons always fire to the center of the screen.
