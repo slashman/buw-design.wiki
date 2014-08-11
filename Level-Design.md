@@ -2,6 +2,8 @@ This document is currently a DRAFT, please feel free to suggest changes.
 
 This document is evolving constantly, based in our experiences developing the project.
 
+We are working with the first dungeon, [Covetous](Dungeon Themes, Covetous), to polish the process.
+
 ## Team Structure
 Several roles are involved in the level design process:
 
@@ -13,11 +15,11 @@ Several roles are involved in the level design process:
 The details for the responsibilities for each role are defined in the following sections.
 
 ## Phase 1 - Dungeon layout
-Before diving into the details of designing the level layout, high level definitions are made to define the detailed theme for each level, and how the different levels interact.
+Before diving into the details of designing the level layout, high level definitions are made to define the subtheme for each level, and how the different levels interact.
 
-The [general themes for each dungeon](Dungeon Themes) are derived from the description of the original dungeons of Ultima IV, and detailed by the general designer.
+The [general themes for each dungeon](Dungeon Themes) are derived from the description of the original dungeons of Ultima IV, and detailed by the general designer with contributions from the level designers.
 
-The [dungeon layout](Dungeon Layouts) includes:
+The dungeon layout includes:
 * The subtheme for each one of the 8 levels of the dungeon
 * The base list of enemies available for each level
 * The base list of terrains, walls and ceilings, available for the detailed level designs.
@@ -27,11 +29,11 @@ The level designers build upon these definitions to design each individual level
 ## Phase 2 - Level Ideation
 A level should play along its subtheme, as defined in the dungeon layout it belongs to. Modifications to the level theme are completely possible and should be discussed with the general designer.
 
-The ideation phase consists on defining the layout of the level, as well as the environments it will contain. It also includes wrapping the physical map around the game plot, placing advancement barriers where required and location the plot NPCs.
+The ideation phase consists on defining the layout of the level, as well as the environments it will contain. It also includes wrapping the physical map around the quests, placing advancement barriers where required.
 
 Levels maps are a maximum of 192x192 meters long. 
 
-Special features for the level are welcome and should be discussed with the general designer and the programmer, to define if they fit the player experience and if they are doable technically.
+Special features/traps for the level are welcome and should be discussed with the general designer and the programmer, to define if they fit the player experience and if they are doable technically.
 
 Since the layout will later be mapped to a 64x64 tiles grid with certain constraints, you might want to keep these in mind in order to avoid designing levels that are too hard to fit into the engine. (Check Phase 3 section).
 
