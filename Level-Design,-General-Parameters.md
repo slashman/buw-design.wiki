@@ -41,14 +41,16 @@ Level ideation should include the following:
 
 The results of the Phase 1 for a dungeon level is a freeform document, which should include a drawing for the dungeon layout
 
-## Phase 3 - Technical Document
+## Phase 3 - Technical Design
 In this phase, the Level Designer proceeds to transform the level ideation into assets that can be readily used by the main programmer.
 
-The main task consists on mapping the dungeon layout as a three layers 64x64 tiles map. For this we are going to be using Tiled. The layers are:
+The main task consists on mapping the dungeon layout as a three layers 64x64 tiles map. For this we are going to be using [Tiled](www.mapeditor.org). The layers are:
 * Ground layer
 * Walls layer
 * Ceiling layer
 
-A special tileset is used to define the wall layer, it consist on 8 different color tiles including diagonal variations; each color is mapped to a wall type, as defined on the level ideation.
+A special tileset is used to define the map layers; it consists on:
+* Wall tiles: 8 different colors including diagonal variations; each color is mapped to a wall type, as defined on the level ideation.
+* Ground tiles: 8 different colors, marked as G
+* Ceiling tiles: 4 different colors, marked as C
 
-WIP
