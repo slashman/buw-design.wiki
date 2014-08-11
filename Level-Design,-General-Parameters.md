@@ -1,4 +1,3 @@
-# General Parameters for Level Design
 This document is currently a DRAFT, please feel free to suggest changes.
 
 This document is evolving constantly, based in our experiences developing the project.
