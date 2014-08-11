@@ -1,4 +1,4 @@
-https://slashland.files.wordpress.com/2014/08/britannianunderworld.png
+![Britannian Underworld Logo](https://slashland.files.wordpress.com/2014/08/britannianunderworld.png)
 
 Britannia: the Age of Enlightenment has begun, millions of individuals embark into The Quest of the Avatar, but only one will succeed. The Ultimate challenge lies underground in the dungeons of virtue scattered on the Britannian mainland and islands... deep in the bowels of the land lie the stones of virtue, invaluable artifacts needed to get the Key of Three Parts and reach the definitive piece of knowledge: The Codex of Ultimate Wisdom.
 
@@ -15,4 +15,5 @@ The game will be Open Source, and accessible online via any decent browser.
 ## Links
 * <a href="http://jucarave.com/games/san3de/" target="_blank">Current version</a> of the raycasting engine
 * [Dev Log](http://slashland.wordpress.com/category/ultima/britannian-underworld/)
-https://slashland.files.wordpress.com/2014/08/screen-shot-2014-08-07-at-12-35-54-pm.png
+
+![Screenshot](https://slashland.files.wordpress.com/2014/08/screen-shot-2014-08-07-at-12-35-54-pm.png)
