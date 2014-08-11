@@ -6,7 +6,6 @@ There are basically 4 weapon types, variations in color and texture can be appli
 * Dagger
 * Mace
 * Axe
-* Magic Axe
 * Sword
 * Magic Sword
 * Mystic Sword
@@ -18,3 +17,6 @@ Items in this collection are textures to be used as projectiles for ranged weapo
 * Arrow
 * Crossbow Bolt
 * Energy Bolt
+* Magic Axe (Throwing axe)
+
+Projectiles are animated along a 30 degrees path going into the center of the viewport.
