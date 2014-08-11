@@ -3,3 +3,6 @@
 * [Despise](Dungeon Themes, Despise)
 * [Destard](Dungeon Themes, Destard)
 * [Hythloth](Dungeon Themes, Hythloth)
+* [Shame](Dungeon Themes, Shame)
+* [Wrong](Dungeon Themes, Wrong)
+* [Stygian Abyss](Dungeon Themes, Stygian Abyss)
