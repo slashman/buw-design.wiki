@@ -1,3 +1,5 @@
+## Lore
+
 The dungeon Hythloth is perhaps the most curious of mysterious of underground Britannia. There are two entrants that are known of, one out in back of the castle of our liege lord, and the other on the Isle of the Abyss, 'Tis said that the tunnels run far beneath the ocean and to great distances. Indeed, one must begin at the very bottom of this dungeon and work upwards to the surface, which leaves one at the farthest reaches of our land. There are Altar Rooms of Truth, Love and Courage to be found in the depths here.
 - from The Way of the Avatar (Ultima IV)
 
