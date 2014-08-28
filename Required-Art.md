@@ -1,3 +1,5 @@
+All art contributed to the project is subject to CC by SA license.
+
 ## Enemies
 For each enemy we need the following 4 frames animations:
 * Front, walking towards the player
