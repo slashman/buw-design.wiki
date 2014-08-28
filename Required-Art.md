@@ -1,3 +1,53 @@
+## Enemies
+For each enemy we need the following 4 frames animations:
+* Front, walking towards the player
+* Attacking the player
+* Taking damage
+* Dying
+
+Enemy Size: The frame size for enemies is 32x32, however depending on the enemy size its sprite size may vary as follows.
+* Normal: About 24x24
+* Big: 32x32
+
+This is the list of enemies, taken from http://wiki.ultimacodex.com/wiki/Ultima_IV_Monster_Data
+
+For each enemy there's a reference image, name, size, attack type and whether it's a flying enemy. Flying enemies are drawn a bit higher and woobling up and down.
+
+The reference 16x16 image (obtained from the xu4 project) can be used as basis for the new one. Palette should be limited to 8 colors per sprite (not including black or transparency)
+
+* ![](http://wiki.ultimacodex.com/images/b/bc/XU4-rat_anim.gif) Giant Rat, Normal
+* ![](http://wiki.ultimacodex.com/images/7/76/XU4-bat_anim.gif) Giant Bat, Normal
+* ![](http://wiki.ultimacodex.com/images/a/ac/XU4-spider_anim.gif) Giant Spider, Normal
+* ![](http://wiki.ultimacodex.com/images/2/20/XU4-ghost_anim.gif) Ghost, Normal, Flying
+* ![](http://wiki.ultimacodex.com/images/0/0b/XU4-slime_anim.gif) Slime, Normal
+* ![](http://wiki.ultimacodex.com/images/5/5f/XU4-troll_anim.gif) Troll, Big, Throws Stones
+* ![](http://wiki.ultimacodex.com/images/1/17/XU4-gremlin_anim.gif) Gremlin, Normal
+* ![](http://wiki.ultimacodex.com/images/c/c8/XU4-mimic_anim.gif) Mimic, Normal
+* ![](http://wiki.ultimacodex.com/images/3/3c/XU4-reaper_anim.gif) Reaper, Big, Ranged Spell
+* ![](http://wiki.ultimacodex.com/images/1/17/XU4-insects_anim.gif) Insects, Normal, Flying
+* ![](http://wiki.ultimacodex.com/images/6/6b/XU4-gazer_anim.gif) Gazer, Big, Ranged Spell, Flying
+* ![](http://wiki.ultimacodex.com/images/7/7d/XU4-phantom_anim.gif) Phantom, Normal
+* ![](http://wiki.ultimacodex.com/images/e/e2/XU4-orc_anim.gif) Orc, Normal
+* ![](http://wiki.ultimacodex.com/images/1/11/XU4-skeleton_anim.gif) Skeleton, Normal
+* ![](http://wiki.ultimacodex.com/images/a/ad/XU4-rogue_anim.gif) Rogue, Normal
+* ![](http://wiki.ultimacodex.com/images/4/47/XU4-python_anim.gif) Python, Normal
+* ![](http://wiki.ultimacodex.com/images/4/4d/XU4-ettin_anim.gif) Ettin, Big, Throws Rocks
+* ![](http://wiki.ultimacodex.com/images/6/63/XU4-headless_anim.gif) Headless, Normal
+* ![](http://wiki.ultimacodex.com/images/4/43/XU4-cyclops_anim.gif) Cyclops, Big, Throws Rocks
+* ![](http://wiki.ultimacodex.com/images/0/07/XU4-wisp_anim.gif) Wisp, Normal, Flying
+* ![](http://wiki.ultimacodex.com/images/4/45/XU4-mage-evil_anim.gif) Mage, Normal, Ranged Spell
+* ![](http://wiki.ultimacodex.com/images/7/7c/XU4-liche_anim.gif) Liche, Normal, Ranged Spell
+* ![](http://wiki.ultimacodex.com/images/3/30/XU4-lavalizard_anim.gif) Lava Lizard, Normal
+* ![](http://wiki.ultimacodex.com/images/d/d1/XU4-zorn_anim.gif) Zorn, Normal
+* ![](http://wiki.ultimacodex.com/images/6/6c/XU4-daemon_anim.gif) Daemon, Big, Ranged Fire, Flying
+* ![](http://wiki.ultimacodex.com/images/9/92/XU4-hydra_anim.gif) Hydra, Big, Ranged Fire
+* ![](http://wiki.ultimacodex.com/images/9/91/XU4-dragon_anim.gif) Dragon, Big, Ranged Fire, Flying
+* ![](http://wiki.ultimacodex.com/images/8/85/XU4-balron_anim.gif) Balron, Big, Ranged Bolt, Flying
+* ![](http://wiki.ultimacodex.com/images/1/1a/XU4-nixie_anim.gif) Nixie, Normal, Ranged Spell
+* ![](http://wiki.ultimacodex.com/images/8/80/XU4-squid_anim.gif) Giant Squid, Big
+* ![](http://wiki.ultimacodex.com/images/2/2d/XU4-serpent_anim.gif) Sea Serpent, Big, Ranged Bolt
+* ![](http://wiki.ultimacodex.com/images/b/b4/XU4-seahorse_anim.gif) Seahorse, Normal, Ranged Bolt
+
 ## Viewport Weapons
 This collection refers to mid resolution (Viewport is 208*127) animated textures to be used in the viewport for the weapons. Each weapon type requires an attack animation (It is assumed that the last frame of the attack animation can be used for the stand by image for the weapon)
 
