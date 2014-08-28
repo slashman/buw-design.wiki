@@ -11,7 +11,7 @@ Enemy Size: The frame size for enemies is 32x32, however depending on the enemy 
 
 This is the list of enemies, taken from http://wiki.ultimacodex.com/wiki/Ultima_IV_Monster_Data
 
-For each enemy there's a reference image, name, size, attack type and whether it's a flying enemy. Flying enemies are drawn a bit higher and woobling up and down.
+For each enemy there's a reference image, name, size, attack type and whether it's a flying enemy. Flying enemies are drawn a bit higher and woobling up and down. Swimming enemies are drawn inside bodies of water, so only the upper part of their body is shown.
 
 The reference 16x16 image (obtained from the xu4 project) can be used as basis for the new one. Palette should be limited to 8 colors per sprite (not including black or transparency)
 
@@ -57,14 +57,14 @@ The reference 16x16 image (obtained from the xu4 project) can be used as basis f
 * ![](http://wiki.ultimacodex.com/images/8/85/XU4-balron_anim.gif) Balron, Big, Ranged Bolt, Flying
 
 ![](http://wiki.ultimacodex.com/images/thumb/9/95/Balrog.gif/168px-Balrog.gif)
-* ![](http://wiki.ultimacodex.com/images/1/1a/XU4-nixie_anim.gif) Nixie, Normal, Ranged Spell
+* ![](http://wiki.ultimacodex.com/images/1/1a/XU4-nixie_anim.gif) Nixie, Normal, Ranged Spell, Swimming
 
 ![](http://wiki.ultimacodex.com/images/thumb/3/39/Nixie.gif/168px-Nixie.gif)
-* ![](http://wiki.ultimacodex.com/images/8/80/XU4-squid_anim.gif) Giant Squid, Big, Attack with tentacles
-* ![](http://wiki.ultimacodex.com/images/2/2d/XU4-serpent_anim.gif) Sea Serpent, Big, Ranged Bolt
+* ![](http://wiki.ultimacodex.com/images/8/80/XU4-squid_anim.gif) Giant Squid, Big, Attack with tentacles, Swimming
+* ![](http://wiki.ultimacodex.com/images/2/2d/XU4-serpent_anim.gif) Sea Serpent, Big, Ranged Bolt, Swimming
 
 ![](http://wiki.ultimacodex.com/images/thumb/c/c0/Monster-seaserpent.gif/168px-Monster-seaserpent.gif)
-* ![](http://wiki.ultimacodex.com/images/b/b4/XU4-seahorse_anim.gif) Seahorse, Normal, Ranged Bolt
+* ![](http://wiki.ultimacodex.com/images/b/b4/XU4-seahorse_anim.gif) Seahorse, Normal, Ranged Bolt, Swimming
 
 ## Viewport Weapons
 This collection refers to mid resolution (Viewport is 208*127) animated textures to be used in the viewport for the weapons. Each weapon type requires an attack animation (It is assumed that the last frame of the attack animation can be used for the stand by image for the weapon)
