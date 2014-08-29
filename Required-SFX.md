@@ -75,4 +75,6 @@ For each weapon type we need a sound effect used when attacking:
 ## Environmental
 * Opening a door
 * Walking
+* Swimming
 * Player being injured
+* Player scream (Dying)
