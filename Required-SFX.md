@@ -71,3 +71,8 @@ For each weapon type we need a sound effect used when attacking:
 * Thrown Rock
 * Bow
 * Crossbow
+
+## Environmental
+* Opening a door
+* Walking
+* Player being injured
