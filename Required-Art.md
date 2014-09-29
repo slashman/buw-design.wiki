@@ -90,3 +90,7 @@ Items in this collection are textures to be used as projectiles for ranged weapo
 * Magic Axe (Throwing axe)
 
 Projectiles are animated along a 30 degrees path going into the center of the viewport.
+
+## Terrain Textures
+* 64x64
+* 20 different textures
