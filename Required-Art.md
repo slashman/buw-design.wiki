@@ -7,9 +7,9 @@ For each enemy we need the following 4 frames animations:
 * Taking damage
 * Dying
 
-Enemy Size: The frame size for enemies is 32x32, however depending on the enemy size its sprite size may vary as follows.
-* Normal: About 24x24
-* Big: 32x32
+Enemy Size: The frame size for enemies is 64x64, however depending on the enemy size its sprite size may vary as follows.
+* Normal: About 48x48
+* Big: 64x64
 
 This is the list of enemies, taken from http://wiki.ultimacodex.com/wiki/Ultima_IV_Monster_Data
 
