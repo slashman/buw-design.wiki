@@ -1,1 +1,1 @@
-The general designed of the project, historically, is slashie.
+The general designer of the project, historically, is slashie.
