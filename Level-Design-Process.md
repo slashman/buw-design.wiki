@@ -2,13 +2,13 @@ This document is currently a DRAFT, please feel free to suggest changes.
 
 This document is evolving constantly, based in our experiences developing the project.
 
-We are working with the first dungeon, [Covetous](Dungeon Themes, Covetous), to polish the process.
+We are working with the first dungeon, [Covetous](Dungeon-Themes,-Covetous), to polish the process.
 
 ## Team Structure
 Several roles are involved in the level design process:
 
-* [General Designer](General Designer)
-* [Main Programmer](Main Programmer)
+* [General Designer](General-Designer)
+* [Main Programmer](Main-Programmer)
 * Level Designer
 * Pixel Artist
 
@@ -17,7 +17,7 @@ The details for the responsibilities for each role are defined in the following 
 ## Phase 1 - Dungeon layout
 Before diving into the details of designing the level layout, high level definitions are made to define the subtheme for each level, and how the different levels interact.
 
-The [general themes for each dungeon](Dungeon Themes) are derived from the description of the original dungeons of Ultima IV, and detailed by the general designer with contributions from the level designers.
+The [general themes for each dungeon](Dungeon-Themes) are derived from the description of the original dungeons of Ultima IV, and detailed by the general designer with contributions from the level designers.
 
 The dungeon layout includes:
 * The subtheme for each one of the 8 levels of the dungeon
